@@ -316,33 +316,64 @@ export function ParijayeeSite() {
 
         <section className="journey-section" id="journey" aria-labelledby="journey-title">
           <div className="section-wrap journey-wrap">
-            <div className="journey-collage" aria-label="Illustrative images representing shared creativity and community">
-              <IllustrationFigure
-                src={workshopImage.url}
-                alt="Illustration of people sharing a creative workshop around a table."
-                className="journey-image journey-image--workshop"
-              />
-              <IllustrationFigure
-                src={culturalImage.url}
-                alt="Illustration of a community cultural evening with music and performance."
-                className="journey-image journey-image--culture"
-              />
-              <IllustrationFigure
-                src={creativeImage.url}
-                alt="Illustration of handmade art and painted terracotta birds."
-                className="journey-image journey-image--art"
-              />
+            <div className="journey-heading">
+              <div className="journey-copy">
+                <SectionMarker>03 / OUR JOURNEY</SectionMarker>
+                <h2 id="journey-title">A story shaped<br />together.</h2>
+              </div>
+              <div className="journey-intro">
+                <p>
+                  Parijayee Pakhi began in <span className="editable-placeholder">[add founding year]</span>, when <span className="editable-placeholder">[add the names of the people who initiated it]</span> came together around a shared belief: every person deserves room to create, choose and belong.
+                </p>
+                <p className="journey-note">The founding details and milestones are placeholders until the organisation confirms its story.</p>
+              </div>
             </div>
-            <div className="journey-copy">
-              <SectionMarker>03 / OUR JOURNEY</SectionMarker>
-              <h2 id="journey-title">A story shaped<br />together.</h2>
-              <p>
-                Parijayee Pakhi began in <span className="editable-placeholder">[add founding year]</span>, when <span className="editable-placeholder">[add the names of the people who initiated it]</span> came together around a shared belief: every person deserves room to create, choose and belong.
-              </p>
-              <p>
-                Since then, <span className="editable-placeholder">[add confirmed milestones]</span> have helped shape the organisation and its community. The story is ready to grow with the people who lived it—with their words, memories and photographs.
-              </p>
-              <p className="journey-note">The bracketed details are editable placeholders, not confirmed history.</p>
+
+            <div className="journey-chapters" aria-label="Themes that shape Parijayee Pakhi's journey">
+              <article className="journey-chapter">
+                <span className="journey-chapter-number">01 <span>—</span> A shared belief</span>
+                <div className="journey-chapter-image">
+                  <IllustrationFigure
+                    src={culturalImage.url}
+                    alt="Illustration of a community cultural evening with music and performance."
+                    className="journey-story-image"
+                  />
+                </div>
+                <div className="journey-chapter-copy">
+                  <h3>Room to belong</h3>
+                  <p>Every person deserves space to create, make choices and be part of community life.</p>
+                </div>
+              </article>
+
+              <article className="journey-chapter journey-chapter--raised">
+                <span className="journey-chapter-number">02 <span>—</span> Creative expression</span>
+                <div className="journey-chapter-image">
+                  <IllustrationFigure
+                    src={workshopImage.url}
+                    alt="Illustration of people sharing a creative workshop around a table."
+                    className="journey-story-image"
+                  />
+                </div>
+                <div className="journey-chapter-copy">
+                  <h3>Space to make</h3>
+                  <p>Creative activities and cultural programmes bring people together to explore and express themselves.</p>
+                </div>
+              </article>
+
+              <article className="journey-chapter">
+                <span className="journey-chapter-number">03 <span>—</span> Possibilities ahead</span>
+                <div className="journey-chapter-image">
+                  <IllustrationFigure
+                    src={creativeImage.url}
+                    alt="Illustration of handmade art and painted terracotta birds."
+                    className="journey-story-image"
+                  />
+                </div>
+                <div className="journey-chapter-copy">
+                  <h3>Skills for independence</h3>
+                  <p>Practical learning can help open pathways to greater independence and meaningful work.</p>
+                </div>
+              </article>
             </div>
           </div>
         </section>
